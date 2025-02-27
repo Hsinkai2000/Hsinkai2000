@@ -1,5 +1,5 @@
 # 💫 About Me:
-💬 I'm currently a Year 3 student at Nanyang Technological university, studying Information Engineering and Media<br>🔭 I’m currently working on building Mobile applications with AI integration<br>👯 I’m looking to collaborate on any work that is interesting<br>🤝 I’m looking for help with creating an application for bowlers with AI-generated tips<br>🌱 I’m currently learning Generative AI and how RPA can be integrated
+💬 I'm currently a Final Year student at Nanyang Technological university, studying Information Engineering and Media<br>🔭 I’m currently working on building Mobile applications with AI integration<br>👯 I’m looking to collaborate on any work that is interesting<br>🤝 I’m looking for help with creating an application for bowlers with AI-generated tips<br>🌱 I’m currently learning Generative AI and how RPA can be integrated
 
 
 ## 🌐 Socials:
